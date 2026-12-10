@@ -1,72 +1,39 @@
-# History files
+# Identifiable or withheld data, drafts and local copies (see package_excludes.txt)
+_local/
+_not_for_release/
+
+# Sample-frame rasters (WorldPop, URCA, licensed AtlasAI) and boundaries (download step)
+Data/raw/sample_frame/
+# Sample-frame intermediates: only the files listed below ship
+Data/processed/*
+!Data/processed/frame_fig2_households.csv
+!Data/processed/frame_table4_households.csv
+# Comparisons with the article and the submitted-manuscript outputs (cited in REPLICATION.md)
+!Data/processed/fig2_compared_with_published.csv
+!Data/processed/table4_compared_with_published.csv
+!Data/processed/submitted_manuscript/
+
+# Run logs (written by run_all.R; machine-specific paths)
+logs/
+
+# Packaging check output (local)
+release_files.txt
+
+# R environment
+renv/lib/
+renv/library/
+renv/staging/
 .Rhistory
 .Rapp.history
-
-# Session Data files
 .RData
 .RDataTmp
-
-# User-specific files
 .Ruserdata
-
-# Example code in package build process
-*-Ex.R
-
-# Output files from R CMD build
-/*.tar.gz
-
-# Output files from R CMD check
-/*.Rcheck/
-
-# RStudio files
 .Rproj.user/
-
-# produced vignettes
-vignettes/*.html
-vignettes/*.pdf
-
-# OAuth2 token, see https://github.com/hadley/httr/releases/tag/v0.3
+.Renviron
 .httr-oauth
 
-# knitr and R markdown default cache directories
-*_cache/
-/cache/
+# OS
+.DS_Store
 
-# Temporary files created by R markdown
-*.utf8.md
-*.knit.md
-
-# R Environment Variables
-.Renviron
-
-# pkgdown site
-docs/
-
-# translation temp files
-po/*~
-
-# RStudio Connect folder
-rsconnect/
-*.png
-*.ldf
-*.sty
-*.aux
-*.bbl
-*.blg
-*.fff
-*.log
-*.tex
-*.out
-*.pdf
-*.gz
-*.ttt
-*.bst
-*.bib
-*.docx
-*.xlsx
-*.cls
-Manuscript/ref.bib.bak
-Manuscript/ref.bib.sav.tmp
-
-# Survey codebooks travel with the archive
-!Data/Survey/*_odk_*.xlsx
+# Stray graphics device output
+Rplots.pdf

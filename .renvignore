@@ -1,0 +1,8 @@
+# Sample-frame stages A and B and the Fig. 3 map use spatial packages from the system library,
+# not renv.lock (README, Requirements); keep them out of renv's dependency scan.
+Code/01_build_sample_grid.R
+Code/02_count_frame_households.R
+Code/04_draw_fig3_map.R
+Code/original/
+_local/
+_not_for_release/

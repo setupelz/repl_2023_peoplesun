@@ -1,3 +1,9 @@
+# Step 2 of run_all.R: descriptive tables and figures of the submitted manuscript (February 2023),
+# which were dropped at revision and are not in the published data descriptor.
+# Reads:  Data/raw/survey/ (household and enterprise files, appliance and stove modules, EA key, codebooks).
+# Writes: Data/processed/submitted_manuscript/submitted_*.tex and submitted_*.png.
+# The authors' script (R/paper1.R in the 2023 archive), with paths edited to this layout.
+#
 # title: Electricity supply quality and use among rural and peri-urban households 
 # and small firms in Nigeria
 # author: Setu Pelz
@@ -14,20 +20,21 @@ p_load(dplyr, tidyr, stringr, forcats, readxl, ggplot2, patchwork, ggrepel)
 
 #misc
 p_load(here, kableExtra)
+dir.create(here("Data", "processed", "submitted_manuscript"), recursive = TRUE, showWarnings = FALSE)
 
 # Avoid scientific notation
 options(scipen = 999)
 
 # READ IN HOUSEHOLD DATA -------------------------------------------------------
 
-maindata_hh <- read.csv(here("Data", "Survey", "peoplesun_hh_anon.csv"))
-apps_hh <- read.csv(here("Data", "Survey", "peoplesun_hhapps_anon.csv"))
-stoves_hh <- read.csv(here("Data", "Survey", "peoplesun_hhstoves_anon.csv"))
+maindata_hh <- read.csv(here("Data", "raw", "survey", "peoplesun_hh_anon.csv"))
+apps_hh <- read.csv(here("Data", "raw", "survey", "peoplesun_hhapps_anon.csv"))
+stoves_hh <- read.csv(here("Data", "raw", "survey", "peoplesun_hhstoves_anon.csv"))
 
-strata <- read.csv(here("Data", "Survey", "eaidgeokey_eas_anon.csv"))
+strata <- read.csv(here("Data", "raw", "survey", "eaidgeokey_eas_anon.csv"))
 
-codebook_hh <- readxl::read_xlsx(here("Data", "Survey", "peoplesun_hh_odk_codebook.xlsx"))
-choices_hh <- readxl::read_xlsx(here("Data", "Survey", "peoplesun_hh_odk_choices.xlsx"))
+codebook_hh <- readxl::read_xlsx(here("Data", "raw", "survey", "peoplesun_hh_odk_codebook.xlsx"))
+choices_hh <- readxl::read_xlsx(here("Data", "raw", "survey", "peoplesun_hh_odk_choices.xlsx"))
 
 # Generate additional variables ------------------------------------------------
 
@@ -55,12 +62,12 @@ maindata_hh <- maindata_hh %>%
 
 # READ IN ENTERPRISE DATA ------------------------------------------------------
 
-maindata_ent <- read.csv(here("Data", "Survey", "peoplesun_ent_anon.csv"))
-apps_ent <- read.csv(here("Data", "Survey", "peoplesun_entapps_anon.csv"))
-stoves_ent <- read.csv(here("Data", "Survey", "peoplesun_entstoves_anon.csv"))
+maindata_ent <- read.csv(here("Data", "raw", "survey", "peoplesun_ent_anon.csv"))
+apps_ent <- read.csv(here("Data", "raw", "survey", "peoplesun_entapps_anon.csv"))
+stoves_ent <- read.csv(here("Data", "raw", "survey", "peoplesun_entstoves_anon.csv"))
 
-codebook_ent <- readxl::read_xlsx(here("Data", "Survey", "peoplesun_ent_odk_codebook.xlsx"))
-choices_ent <- readxl::read_xlsx(here("Data", "Survey", "peoplesun_ent_odk_choices.xlsx"))
+codebook_ent <- readxl::read_xlsx(here("Data", "raw", "survey", "peoplesun_ent_odk_codebook.xlsx"))
+choices_ent <- readxl::read_xlsx(here("Data", "raw", "survey", "peoplesun_ent_odk_choices.xlsx"))
 
 # Generate additional variables ------------------------------------------------
 
@@ -98,7 +105,7 @@ maindata_hh %>%
       linesep = "") %>% 
   kable_styling() %>% 
   gsub(".(begin|end){table.*}", "", ., perl = TRUE) %>% 
-  save_kable(file = here("Manuscript", "Tables", "summarystats_hh.tex"))
+  save_kable(file = here("Data", "processed", "submitted_manuscript", "submitted_summary_stats_households.tex"))
 
 # General summary of enterprise sample
 maindata_ent %>% 
@@ -125,7 +132,7 @@ maindata_ent %>%
       linesep = "") %>% 
   kable_styling() %>% 
   gsub(".(begin|end){table.*}", "", ., perl = TRUE) %>% 
-  save_kable(file = here("Manuscript", "Tables", "summarystats_ent.tex"))
+  save_kable(file = here("Data", "processed", "submitted_manuscript", "submitted_summary_stats_enterprises.tex"))
 
 # Zone-wise electricity access summary
 zonecomelec <- maindata_hh %>% 
@@ -168,7 +175,7 @@ rbind(zonecomelec,zonelightsrc_hh) %>%
   pack_rows("Community-level", 1,1) %>% 
   pack_rows("Household-level",2, 9) %>% 
   gsub(".(begin|end){table.*}", "", ., perl = TRUE) %>% 
-  save_kable(file = here("Manuscript", "Tables", "access_commhh.tex"))
+  save_kable(file = here("Data", "processed", "submitted_manuscript", "submitted_grid_access_by_zone.tex"))
 
 # Primary and secondary supply -------------------------------------------------
 
@@ -215,7 +222,7 @@ maindata_hh %>%
   group_rows("North West", 6, 10) %>%
   group_rows("South South", 11, 15) %>% 
   gsub(".(begin|end){table.*}", "", ., perl = TRUE) %>% 
-  save_kable(file = here("Manuscript", "Tables", "prisecelec_hh_tbl.tex"))
+  save_kable(file = here("Data", "processed", "submitted_manuscript", "submitted_electricity_sources_households.tex"))
 
 maindata_ent %>% 
   select(entid, q302, q303, q301, zone) %>%
@@ -259,7 +266,7 @@ maindata_ent %>%
   group_rows("North West", 6, 10) %>%
   group_rows("South South", 11, 15) %>% 
   gsub(".(begin|end){table.*}", "", ., perl = TRUE) %>% 
-  save_kable(file = here("Manuscript", "Tables", "prisecelec_ent_tbl.tex"))
+  save_kable(file = here("Data", "processed", "submitted_manuscript", "submitted_electricity_sources_enterprises.tex"))
 
 # Cooking access ---------------------------------------------------------------
 
@@ -307,7 +314,7 @@ prisecstove_hh %>%
   group_rows("North West", 6, 10) %>%
   group_rows("South South", 11, 15) %>% 
   gsub(".(begin|end){table.*}", "", ., perl = TRUE) %>% 
-  save_kable(file = here("Manuscript", "Tables", "prisecstove_hh_tbl.tex"))
+  save_kable(file = here("Data", "processed", "submitted_manuscript", "submitted_cooking_sources_households.tex"))
 
 # Grid supply hours ------------------------------------------------------------
 
@@ -329,7 +336,7 @@ ggplot(aes(q307_3, fill = survey)) +
   theme_bw() +
   theme(legend.position = "top")
 
-ggsave(filename = here("Manuscript", "Figures", "grid_supplyhrs.png"),
+ggsave(filename = here("Data", "processed", "submitted_manuscript", "submitted_grid_supply_hours.png"),
        width = 10, height = 4)
 
 # Appliances ownership ---------------------------------------------------------
@@ -407,7 +414,7 @@ rbind(appown_hh %>% mutate(survey = "Household"),
   theme(axis.text.x = element_text(angle = 45, hjust = 1),
         legend.position = "top")
 
-ggsave(filename = here("Manuscript", "Figures", "genapp_own.png"),
+ggsave(filename = here("Data", "processed", "submitted_manuscript", "submitted_appliance_ownership.png"),
        width = 10, height = 4)
 
 # Energy services --------------------------------------------------------------
@@ -443,7 +450,7 @@ maindata_hh %>%
        subtitle = "I agree, at least somewhat, that our household ... ") +
   theme_bw()
 
-ggsave(filename = here("Manuscript", "Figures", "enerserve_hh.png"),
+ggsave(filename = here("Data", "processed", "submitted_manuscript", "submitted_energy_services_households.png"),
        width = 10, height = 4)
 
 maindata_ent %>% 
@@ -475,5 +482,5 @@ maindata_ent %>%
        subtitle = "I agree, at least somewhat, that ... ") +
   theme_bw()
 
-ggsave(filename = here("Manuscript", "Figures", "enerserve_ent.png"),
+ggsave(filename = here("Data", "processed", "submitted_manuscript", "submitted_energy_services_enterprises.png"),
        width = 10, height = 3)

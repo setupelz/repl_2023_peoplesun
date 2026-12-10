@@ -1,0 +1,31 @@
+"zone","strata","label","published_label","match"
+"North Central","Urban core","91%","91%",TRUE
+"North Central","Town","46%","46%",TRUE
+"North Central","<1hr to large city","54%","54%",TRUE
+"North Central","<1hr to int. city","20%","20%",TRUE
+"North Central","<1hr to small city/town+","9%","9%",TRUE
+"North East","Urban core","84%","84%",TRUE
+"North East","Town","34%","34%",TRUE
+"North East","<1hr to large city","22%","22%",TRUE
+"North East","<1hr to int. city","18%","18%",TRUE
+"North East","<1hr to small city/town+","8%","8%",TRUE
+"North West","Urban core","95%","95%",TRUE
+"North West","Town","71%","71%",TRUE
+"North West","<1hr to large city","24%","24%",TRUE
+"North West","<1hr to int. city","17%","17%",TRUE
+"North West","<1hr to small city/town+","10%","10%",TRUE
+"South East","Urban core","69%","69%",TRUE
+"South East","Town","33%","33%",TRUE
+"South East","<1hr to large city","33%","33%",TRUE
+"South East","<1hr to int. city","16%","16%",TRUE
+"South East","<1hr to small city/town+","6%","6%",TRUE
+"South South","Urban core","94%","94%",TRUE
+"South South","Town","65%","65%",TRUE
+"South South","<1hr to large city","56%","56%",TRUE
+"South South","<1hr to int. city","42%","42%",TRUE
+"South South","<1hr to small city/town+","21%","21%",TRUE
+"South West","Urban core","93%","93%",TRUE
+"South West","Town","49%","49%",TRUE
+"South West","<1hr to large city","49%","49%",TRUE
+"South West","<1hr to int. city","26%","26%",TRUE
+"South West","<1hr to small city/town+","8%","8%",TRUE

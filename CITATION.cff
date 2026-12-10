@@ -8,6 +8,10 @@ license: MIT
 repository-code: https://github.com/setupelz/repl_2023_peoplesun
 url: https://github.com/setupelz/repl_2023_peoplesun/releases
 doi: 10.5281/zenodo.22687002
+identifiers:
+  - type: doi
+    value: 10.7910/DVN/GTNEJD
+    description: Survey data, Harvard Dataverse (ODC-By 1.0)
 authors:
   - family-names: Pelz
     given-names: Setu

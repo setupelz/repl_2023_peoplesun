@@ -1,0 +1,31 @@
+zone,strata,published_label
+North Central,"Urban core",91%
+North Central,"Town",46%
+North Central,"<1hr to large city",54%
+North Central,"<1hr to int. city",20%
+North Central,"<1hr to small city/town+",9%
+North East,"Urban core",84%
+North East,"Town",34%
+North East,"<1hr to large city",22%
+North East,"<1hr to int. city",18%
+North East,"<1hr to small city/town+",8%
+North West,"Urban core",95%
+North West,"Town",71%
+North West,"<1hr to large city",24%
+North West,"<1hr to int. city",17%
+North West,"<1hr to small city/town+",10%
+South East,"Urban core",69%
+South East,"Town",33%
+South East,"<1hr to large city",33%
+South East,"<1hr to int. city",16%
+South East,"<1hr to small city/town+",6%
+South South,"Urban core",94%
+South South,"Town",65%
+South South,"<1hr to large city",56%
+South South,"<1hr to int. city",42%
+South South,"<1hr to small city/town+",21%
+South West,"Urban core",93%
+South West,"Town",49%
+South West,"<1hr to large city",49%
+South West,"<1hr to int. city",26%
+South West,"<1hr to small city/town+",8%

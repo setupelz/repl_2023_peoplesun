@@ -1,0 +1,226 @@
+zone,state,eaid,hhsize,urca_cat,urca,asset_cat,asset,elec2013,elec2016,elec2019
+North Central,Kogi,KO_151,3.7,<1hr to int. city,10,High Wealth,7,1,1,1
+North Central,Kogi,KO_157,3.7,<1hr to int. city,10,High Wealth,8,1,1,1
+North Central,Kogi,KO_160,3.7,<1hr to int. city,10,High Wealth,8,1,1,1
+North Central,Kogi,KO_156,3.7,<1hr to int. city,10,High Wealth,8,1,1,1
+North Central,Kogi,KO_159,3.7,<1hr to int. city,10,High Wealth,7,1,1,1
+North Central,Kogi,KO_158,3.7,<1hr to int. city,10,High Wealth,7,1,1,1
+North Central,Nassarawa,NA_177,4.9,<1hr to int. city,11,High Wealth,7,1,1,1
+North Central,Kogi,KO_152,3.7,<1hr to int. city,10,High Wealth,7,1,1,1
+North Central,Nassarawa,NA_176,4.9,<1hr to int. city,11,High Wealth,7,1,1,1
+North Central,Kogi,KO_153,3.7,<1hr to int. city,10,High Wealth,7,1,1,1
+North Central,Nassarawa,NA_175,4.9,<1hr to int. city,11,High Wealth,7,1,1,1
+North Central,Nassarawa,NA_187,4.9,<1hr to int. city,11,High Wealth,7,1,1,1
+North Central,Kogi,KO_150,3.7,<1hr to int. city,10,High Wealth,7,1,1,1
+North Central,Kogi,KO_155,3.7,<1hr to int. city,10,High Wealth,7,1,1,1
+North Central,Kogi,KO_164,3.7,<1hr to int. city,10,High Wealth,7,0,0,1
+North Central,Kogi,KO_169,3.7,<1hr to int. city,10,Low Wealth,6,1,1,1
+North Central,Kogi,KO_154,3.7,<1hr to int. city,10,High Wealth,8,1,1,1
+North Central,Niger,NI_194,5.2,<1hr to int. city,11,High Wealth,8,1,1,1
+North Central,Kogi,KO_168,3.7,<1hr to int. city,10,High Wealth,7,1,1,1
+North Central,Kogi,KO_167,3.7,<1hr to int. city,10,Low Wealth,6,0,0,1
+North Central,Niger,NI_193,5.2,<1hr to int. city,11,High Wealth,7,1,1,1
+North Central,Niger,NI_195,5.2,<1hr to int. city,11,Low Wealth,6,0,1,1
+North Central,Niger,NI_207,5.2,<1hr to int. city,11,Low Wealth,6,1,1,1
+North Central,Nassarawa,NA_184,4.9,<1hr to int. city,11,High Wealth,7,1,1,1
+North Central,Nassarawa,NA_182,4.9,<1hr to int. city,11,High Wealth,7,1,1,1
+North Central,Federal Capital Territory,FC_65,4.5,<1hr to large city,9,High Wealth,8,1,1,1
+North Central,Nassarawa,NA_172,4.9,<1hr to large city,9,High Wealth,7,1,1,1
+North Central,Federal Capital Territory,FC_54,4.5,<1hr to large city,9,High Wealth,7,1,1,1
+North Central,Federal Capital Territory,FC_57,4.5,<1hr to large city,9,High Wealth,8,1,1,1
+North Central,Federal Capital Territory,FC_58,4.5,<1hr to large city,9,High Wealth,8,1,1,1
+North Central,Federal Capital Territory,FC_67,4.5,<1hr to large city,9,High Wealth,8,1,1,1
+North Central,Federal Capital Territory,FC_53,4.5,<1hr to large city,9,High Wealth,8,1,1,1
+North Central,Federal Capital Territory,FC_56,4.5,<1hr to large city,9,High Wealth,8,1,1,1
+North Central,Niger,FC_51,5.2,<1hr to large city,9,High Wealth,7,1,1,1
+North Central,Federal Capital Territory,FC_59,4.5,<1hr to large city,9,High Wealth,8,1,1,1
+North Central,Federal Capital Territory,FC_72,4.5,<1hr to large city,9,High Wealth,8,1,1,1
+North Central,Federal Capital Territory,FC_66,4.5,<1hr to large city,9,High Wealth,7,1,1,1
+North Central,Niger,NI_192,5.2,<1hr to large city,9,High Wealth,7,1,1,1
+North Central,Federal Capital Territory,FC_63,4.5,<1hr to large city,9,High Wealth,8,1,1,1
+North Central,Nassarawa,NA_179,4.9,<1hr to large city,9,High Wealth,7,1,1,1
+North Central,Nassarawa,NA_181,4.9,<1hr to large city,9,High Wealth,7,1,1,1
+North Central,Federal Capital Territory,FC_55,4.5,<1hr to large city,9,High Wealth,7,1,1,1
+North Central,Nassarawa,NA_174,4.9,<1hr to large city,9,Low Wealth,6,1,1,1
+North Central,Niger,NI_191,5.2,<1hr to large city,9,High Wealth,7,1,1,1
+North Central,Federal Capital Territory,FC_62,4.5,<1hr to large city,9,High Wealth,8,1,1,1
+North Central,Federal Capital Territory,FC_74,4.5,<1hr to large city,9,High Wealth,8,1,1,1
+North Central,Nassarawa,NA_178,4.9,<1hr to large city,9,High Wealth,7,0,0,1
+North Central,Federal Capital Territory,FC_60,4.5,<1hr to large city,9,High Wealth,7,1,1,1
+North Central,Federal Capital Territory,FC_52,4.5,<1hr to large city,9,High Wealth,8,1,1,1
+North Central,Federal Capital Territory,FC_64,4.5,<1hr to large city,9,High Wealth,8,1,1,1
+North Central,Federal Capital Territory,FC_61,4.5,<1hr to large city,9,High Wealth,8,1,1,1
+North Central,Nassarawa,NA_180,4.9,<1hr to large city,9,High Wealth,7,0,0,1
+North Central,Nassarawa,NA_183,4.9,<1hr to large city,9,High Wealth,7,1,1,1
+North Central,Nassarawa,NA_188,4.9,<1hr to large city,9,Low Wealth,6,1,1,1
+North Central,Federal Capital Territory,FC_75,4.5,<1hr to large city,9,High Wealth,8,1,1,1
+North Central,Niger,NI_201,5.2,<1hr to small city/town+,12,Low Wealth,5,0,0,1
+North Central,Niger,NI_196,5.2,<1hr to small city/town+,12,Low Wealth,6,1,1,1
+North Central,Niger,NI_197,5.2,<1hr to small city/town+,12,Low Wealth,6,1,1,1
+North Central,Niger,NI_198,5.2,<1hr to small city/town+,18,Low Wealth,6,1,1,1
+North Central,Nassarawa,NA_171,4.9,<1hr to small city/town+,13,High Wealth,7,0,0,1
+North Central,Nassarawa,NA_185,4.9,<1hr to small city/town+,12,Low Wealth,6,1,1,1
+North Central,Niger,NI_202,5.2,<1hr to small city/town+,12,High Wealth,7,1,1,1
+North Central,Kogi,KO_161,3.7,<1hr to small city/town+,12,High Wealth,7,0,0,1
+North Central,Niger,NI_200,5.2,<1hr to small city/town+,12,High Wealth,8,1,1,1
+North Central,Niger,NI_206,5.2,<1hr to small city/town+,12,High Wealth,8,0,1,1
+North Central,Niger,NI_190,5.2,<1hr to small city/town+,12,High Wealth,8,1,1,1
+North Central,Federal Capital Territory,FC_69,4.5,Town,7,High Wealth,8,1,1,1
+North Central,Federal Capital Territory,FC_70,4.5,Town,7,High Wealth,8,1,1,1
+North Central,Federal Capital Territory,FC_68,4.5,Town,7,High Wealth,8,1,1,1
+North Central,Nassarawa,NA_170,4.9,Town,7,Low Wealth,6,1,1,1
+North Central,Niger,NI_199,5.2,Town,7,Low Wealth,6,1,1,1
+North Central,Kogi,KO_165,3.7,Town,7,High Wealth,8,1,1,1
+North Central,Niger,NI_203,5.2,Town,7,High Wealth,7,1,1,1
+North Central,Kogi,KO_163,3.7,Town,7,High Wealth,7,1,1,1
+North Central,Federal Capital Territory,FC_71,4.5,Town,7,High Wealth,8,1,1,1
+North West,Katsina,KT_141,6.3,<1hr to int. city,11,Low Wealth,5,0,1,1
+North West,Kaduna,KD_84,5.5,<1hr to int. city,10,Low Wealth,6,0,0,1
+North West,Kaduna,KD_77,5.5,<1hr to int. city,10,Low Wealth,5,1,1,1
+North West,Zamfara,ZA_247,6.2,<1hr to int. city,10,High Wealth,7,1,1,1
+North West,Katsina,KT_134,6.3,<1hr to int. city,11,Low Wealth,5,0,0,1
+North West,Katsina,KT_132,6.3,<1hr to int. city,11,Low Wealth,5,0,1,1
+North West,Katsina,KT_143,6.3,<1hr to int. city,10,Low Wealth,6,1,1,1
+North West,Katsina,KT_142,6.3,<1hr to int. city,11,Low Wealth,5,0,0,1
+North West,Kaduna,KD_85,5.5,<1hr to int. city,10,Low Wealth,5,0,0,1
+North West,Katsina,KT_136,6.3,<1hr to int. city,11,Low Wealth,6,0,0,1
+North West,Katsina,KT_135,6.3,<1hr to int. city,11,High Wealth,7,1,1,1
+North West,Katsina,KT_131,6.3,<1hr to int. city,11,Low Wealth,6,1,1,1
+North West,Katsina,KT_133,6.3,<1hr to int. city,10,Low Wealth,5,1,1,1
+North West,Kaduna,KD_99,5.5,<1hr to int. city,10,High Wealth,7,1,1,1
+North West,Katsina,KT_149,6.3,<1hr to int. city,10,Low Wealth,6,1,1,1
+North West,Kaduna,KD_100,5.5,<1hr to int. city,10,Low Wealth,6,0,0,1
+North West,Katsina,KT_145,6.3,<1hr to int. city,11,Low Wealth,6,0,0,1
+North West,Katsina,KT_130,6.3,<1hr to int. city,10,High Wealth,7,1,1,1
+North West,Kaduna,KD_88,5.5,<1hr to large city,9,High Wealth,7,0,1,1
+North West,Kano,KN_110,6.2,<1hr to large city,9,High Wealth,7,1,1,1
+North West,Kano,KN_103,6.2,<1hr to large city,9,High Wealth,8,1,1,1
+North West,Katsina,KT_140,6.3,<1hr to large city,9,Low Wealth,6,1,1,1
+North West,Kaduna,KD_90,5.5,<1hr to large city,9,Low Wealth,6,1,1,1
+North West,Kano,KN_118,6.2,<1hr to large city,9,High Wealth,8,1,1,1
+North West,Kano,KN_108,6.2,<1hr to large city,9,High Wealth,7,1,1,1
+North West,Kano,KN_114,6.2,<1hr to large city,9,Low Wealth,6,0,1,1
+North West,Kano,KN_104,6.2,<1hr to large city,9,Low Wealth,6,0,1,1
+North West,Kano,KN_112,6.2,<1hr to large city,9,Low Wealth,5,1,1,1
+North West,Kaduna,KD_76,5.5,<1hr to large city,9,Low Wealth,6,1,1,1
+North West,Kaduna,KD_89,5.5,<1hr to large city,9,High Wealth,7,1,1,1
+North West,Kaduna,KD_79,5.5,<1hr to large city,9,Low Wealth,6,0,0,1
+North West,Kaduna,KD_87,5.5,<1hr to large city,9,Low Wealth,6,1,1,1
+North West,Kaduna,KD_86,5.5,<1hr to large city,9,High Wealth,7,1,1,1
+North West,Kaduna,KD_101,5.5,<1hr to large city,9,High Wealth,7,1,1,1
+North West,Kano,KN_122,6.2,<1hr to large city,9,Low Wealth,6,1,1,1
+North West,Kano,KN_116,6.2,<1hr to large city,9,High Wealth,7,1,1,1
+North West,Kano,KN_120,6.2,<1hr to large city,9,High Wealth,7,1,1,1
+North West,Kaduna,KD_83,5.5,<1hr to large city,9,Low Wealth,6,1,0,1
+North West,Kano,KN_123,6.2,<1hr to large city,9,High Wealth,7,0,0,1
+North West,Kaduna,KD_91,5.5,<1hr to large city,9,High Wealth,8,1,1,1
+North West,Kano,KN_115,6.2,<1hr to large city,9,High Wealth,7,1,1,1
+North West,Kaduna,KD_92,5.5,<1hr to large city,9,High Wealth,8,1,1,1
+North West,Kano,KN_126,6.2,<1hr to large city,9,High Wealth,7,1,1,1
+North West,Kano,KN_125,6.2,<1hr to large city,9,High Wealth,8,1,1,1
+North West,Kano,KN_117,6.2,<1hr to large city,9,High Wealth,8,1,1,1
+North West,Katsina,KT_138,6.3,<1hr to small city/town+,12,Low Wealth,5,0,0,1
+North West,Katsina,KT_128,6.3,<1hr to small city/town+,12,Low Wealth,5,1,1,1
+North West,Katsina,KT_137,6.3,<1hr to small city/town+,12,Low Wealth,6,0,0,1
+North West,Kaduna,KD_82,5.5,<1hr to small city/town+,12,Low Wealth,6,0,0,1
+North West,Zamfara,ZA_244,6.2,<1hr to small city/town+,13,Low Wealth,5,0,1,1
+North West,Katsina,KT_144,6.3,<1hr to small city/town+,12,Low Wealth,5,0,0,1
+North West,Katsina,KT_148,6.3,<1hr to small city/town+,12,Low Wealth,5,1,1,1
+North West,Katsina,KT_129,6.3,<1hr to small city/town+,12,Low Wealth,5,0,1,1
+North West,Kaduna,KD_94,5.5,<1hr to small city/town+,16,Low Wealth,5,0,0,1
+North West,Kano,KN_102,6.2,<1hr to small city/town+,12,Low Wealth,6,1,1,1
+North West,Kaduna,KD_81,5.5,<1hr to small city/town+,12,Low Wealth,6,0,0,1
+North West,Kaduna,KD_80,5.5,<1hr to small city/town+,12,Low Wealth,5,0,0,1
+North West,Kaduna,KD_78,5.5,<1hr to small city/town+,16,Low Wealth,5,0,0,1
+North West,Kaduna,KD_98,5.5,Town,7,High Wealth,8,1,1,1
+North West,Kano,KN_107,6.2,Town,7,Low Wealth,5,0,1,1
+North West,Kano,KN_124,6.2,Town,7,High Wealth,7,1,1,1
+North West,Kaduna,KD_95,5.5,Town,7,High Wealth,7,0,0,1
+North West,Kano,KN_106,6.2,Town,7,High Wealth,7,1,1,1
+North West,Kaduna,KD_97,5.5,Town,7,High Wealth,7,1,0,1
+North West,Kano,KN_113,6.2,Town,7,Low Wealth,6,0,0,1
+North West,Kano,KN_109,6.2,Town,7,Low Wealth,6,1,1,1
+North West,Kaduna,KD_96,5.5,Town,7,High Wealth,7,1,0,1
+North West,Kano,KN_105,6.2,Town,7,Low Wealth,6,0,1,1
+North West,Zamfara,ZA_246,6.2,Town,7,Low Wealth,6,0,1,1
+North West,Kano,KN_111,6.2,Town,7,Low Wealth,6,1,1,1
+North West,Katsina,KT_147,6.3,Town,7,High Wealth,7,0,0,1
+North West,Katsina,KT_139,6.3,Town,7,Low Wealth,6,0,1,1
+North West,Kano,KN_121,6.2,Town,7,Low Wealth,6,1,1,1
+North West,Kano,KN_127,6.2,Town,7,Low Wealth,6,0,1,1
+North West,Katsina,KT_146,6.3,Town,7,Low Wealth,5,1,1,1
+South South,Delta,DE_24,3.4,<1hr to int. city,10,High Wealth,8,1,1,1
+South South,Delta,DE_21,3.4,<1hr to int. city,10,High Wealth,8,1,1,1
+South South,Delta,DE_25,3.4,<1hr to int. city,10,High Wealth,8,1,1,1
+South South,Delta,DE_17,3.4,<1hr to int. city,10,High Wealth,8,1,1,1
+South South,Delta,DE_22,3.4,<1hr to int. city,10,High Wealth,8,1,1,1
+South South,Delta,DE_19,3.4,<1hr to int. city,11,High Wealth,8,1,1,1
+South South,Delta,DE_26,3.4,<1hr to int. city,10,High Wealth,8,1,1,1
+South South,Delta,DE_29,3.4,<1hr to int. city,10,High Wealth,8,1,0,1
+South South,Akwa Ibom,AK_2,3.7,<1hr to int. city,10,High Wealth,8,1,1,1
+South South,Akwa Ibom,AK_6,3.7,<1hr to int. city,10,High Wealth,8,1,1,1
+South South,Akwa Ibom,AK_9,3.7,<1hr to int. city,10,High Wealth,8,1,1,1
+South South,Delta,DE_27,3.4,<1hr to int. city,10,High Wealth,8,1,1,1
+South South,Akwa Ibom,AK_5,3.7,<1hr to int. city,10,High Wealth,8,1,1,1
+South South,Delta,DE_20,3.4,<1hr to int. city,10,High Wealth,8,0,0,1
+South South,Delta,DE_18,3.4,<1hr to int. city,10,High Wealth,8,1,1,1
+South South,Delta,DE_23,3.4,<1hr to int. city,10,High Wealth,8,1,0,1
+South South,Rivers,RI_209,3.8,<1hr to large city,9,High Wealth,9,1,1,1
+South South,Rivers,RI_240,3.8,<1hr to large city,9,High Wealth,9,1,1,1
+South South,Rivers,RI_233,3.8,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Rivers,RI_208,3.8,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Rivers,RI_235,3.8,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Rivers,RI_217,3.8,<1hr to large city,9,High Wealth,9,1,1,1
+South South,Rivers,RI_236,3.8,<1hr to large city,9,High Wealth,9,1,1,1
+South South,Rivers,RI_211,3.8,<1hr to large city,9,High Wealth,9,1,1,1
+South South,Rivers,RI_216,3.8,<1hr to large city,9,High Wealth,9,1,1,1
+South South,Rivers,RI_218,3.8,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Rivers,RI_225,3.8,<1hr to large city,9,High Wealth,9,1,1,1
+South South,Rivers,RI_220,3.8,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Rivers,RI_228,3.8,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Rivers,RI_231,3.8,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Rivers,RI_210,3.8,<1hr to large city,9,High Wealth,9,1,1,1
+South South,Akwa Ibom,AK_4,3.7,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Rivers,RI_223,3.8,<1hr to large city,9,High Wealth,9,1,1,1
+South South,Akwa Ibom,AK_3,3.7,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Akwa Ibom,AK_13,3.7,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Akwa Ibom,AK_16,3.7,<1hr to large city,9,High Wealth,9,1,1,1
+South South,Akwa Ibom,AK_12,3.7,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Rivers,RI_227,3.8,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Akwa Ibom,AK_11,3.7,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Akwa Ibom,AK_7,3.7,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Rivers,RI_224,3.8,<1hr to large city,9,High Wealth,9,1,1,1
+South South,Rivers,RI_222,3.8,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Edo,ED_46,3.8,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Rivers,RI_237,3.8,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Rivers,RI_226,3.8,<1hr to large city,9,High Wealth,7,1,1,1
+South South,Rivers,RI_221,3.8,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Rivers,RI_219,3.8,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Rivers,RI_212,3.8,<1hr to large city,9,High Wealth,7,1,1,1
+South South,Akwa Ibom,AK_14,3.7,<1hr to large city,9,High Wealth,7,1,1,1
+South South,Delta,DE_31,3.4,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Rivers,RI_214,3.8,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Edo,ED_47,3.8,<1hr to large city,9,High Wealth,7,1,1,1
+South South,Rivers,RI_234,3.8,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Rivers,RI_229,3.8,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Delta,DE_43,3.4,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Rivers,RI_230,3.8,<1hr to large city,9,High Wealth,9,1,1,1
+South South,Rivers,RI_241,3.8,<1hr to large city,9,High Wealth,7,1,1,1
+South South,Akwa Ibom,AK_15,3.7,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Delta,DE_41,3.4,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Delta,DE_42,3.4,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Akwa Ibom,AK_8,3.7,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Rivers,RI_213,3.8,<1hr to large city,9,High Wealth,8,1,1,1
+South South,Delta,DE_33,3.4,<1hr to small city/town+,12,High Wealth,8,1,1,1
+South South,Delta,DE_34,3.4,<1hr to small city/town+,12,High Wealth,8,1,1,1
+South South,Delta,DE_32,3.4,<1hr to small city/town+,12,High Wealth,8,1,1,1
+South South,Delta,DE_38,3.4,Town,7,High Wealth,8,0,0,1
+South South,Delta,DE_36,3.4,Town,7,High Wealth,8,0,0,1
+South South,Rivers,RI_232,3.8,Town,7,High Wealth,7,1,1,1
+South South,Delta,DE_37,3.4,Town,7,High Wealth,8,1,1,1
+South South,Rivers,RI_238,3.8,Town,7,High Wealth,8,1,1,1
+South South,Delta,DE_44,3.4,Town,7,High Wealth,8,0,0,1
+South South,Delta,DE_35,3.4,Town,7,High Wealth,8,1,1,1
+South South,Rivers,RI_239,3.8,Town,7,High Wealth,7,1,1,1
+South South,Edo,ED_48,3.8,Town,7,Low Wealth,6,1,1,1
+South South,Delta,DE_39,3.4,Town,7,High Wealth,8,1,1,1

@@ -1,0 +1,61 @@
+"zone","strata","column","regenerated","published","match"
+"North Central","Town","hhs",98297,98297,TRUE
+"North Central","Town","prop",0.11,0.11,TRUE
+"North Central","Town","desiredeas",8,8,TRUE
+"North Central","Town","sampled",9,9,TRUE
+"North Central","Town","com_grid",9,9,TRUE
+"North Central","<1hr to large city","hhs",364067,364067,TRUE
+"North Central","<1hr to large city","prop",0.4,0.4,TRUE
+"North Central","<1hr to large city","desiredeas",30,30,TRUE
+"North Central","<1hr to large city","sampled",30,30,TRUE
+"North Central","<1hr to large city","com_grid",30,30,TRUE
+"North Central","<1hr to int. city","hhs",301774,301774,TRUE
+"North Central","<1hr to int. city","prop",0.33,0.33,TRUE
+"North Central","<1hr to int. city","desiredeas",25,25,TRUE
+"North Central","<1hr to int. city","sampled",25,25,TRUE
+"North Central","<1hr to int. city","com_grid",24,24,TRUE
+"North Central","<1hr to small city/town+","hhs",147266,147266,TRUE
+"North Central","<1hr to small city/town+","prop",0.16,0.16,TRUE
+"North Central","<1hr to small city/town+","desiredeas",12,12,TRUE
+"North Central","<1hr to small city/town+","sampled",11,11,TRUE
+"North Central","<1hr to small city/town+","com_grid",11,11,TRUE
+"North West","Town","hhs",243730,243730,TRUE
+"North West","Town","prop",0.2,0.2,TRUE
+"North West","Town","desiredeas",15,15,TRUE
+"North West","Town","sampled",17,17,TRUE
+"North West","Town","com_grid",17,17,TRUE
+"North West","<1hr to large city","hhs",413041,413041,TRUE
+"North West","<1hr to large city","prop",0.35,0.35,TRUE
+"North West","<1hr to large city","desiredeas",26,26,TRUE
+"North West","<1hr to large city","sampled",27,27,TRUE
+"North West","<1hr to large city","com_grid",26,26,TRUE
+"North West","<1hr to int. city","hhs",275368,275368,TRUE
+"North West","<1hr to int. city","prop",0.23,0.23,TRUE
+"North West","<1hr to int. city","desiredeas",17,17,TRUE
+"North West","<1hr to int. city","sampled",18,18,TRUE
+"North West","<1hr to int. city","com_grid",18,18,TRUE
+"North West","<1hr to small city/town+","hhs",261740,261740,TRUE
+"North West","<1hr to small city/town+","prop",0.22,0.22,TRUE
+"North West","<1hr to small city/town+","desiredeas",17,17,TRUE
+"North West","<1hr to small city/town+","sampled",13,13,TRUE
+"North West","<1hr to small city/town+","com_grid",8,8,TRUE
+"South South","Town","hhs",188965,188965,TRUE
+"South South","Town","prop",0.11,0.11,TRUE
+"South South","Town","desiredeas",8,8,TRUE
+"South South","Town","sampled",10,10,TRUE
+"South South","Town","com_grid",10,10,TRUE
+"South South","<1hr to large city","hhs",1012942,1012942,TRUE
+"South South","<1hr to large city","prop",0.61,0.61,TRUE
+"South South","<1hr to large city","desiredeas",46,46,TRUE
+"South South","<1hr to large city","sampled",46,46,TRUE
+"South South","<1hr to large city","com_grid",46,46,TRUE
+"South South","<1hr to int. city","hhs",356610,356610,TRUE
+"South South","<1hr to int. city","prop",0.22,0.22,TRUE
+"South South","<1hr to int. city","desiredeas",16,17,FALSE
+"South South","<1hr to int. city","sampled",16,16,TRUE
+"South South","<1hr to int. city","com_grid",16,16,TRUE
+"South South","<1hr to small city/town+","hhs",98675,98675,TRUE
+"South South","<1hr to small city/town+","prop",0.06,0.06,TRUE
+"South South","<1hr to small city/town+","desiredeas",5,5,TRUE
+"South South","<1hr to small city/town+","sampled",3,3,TRUE
+"South South","<1hr to small city/town+","com_grid",3,3,TRUE

@@ -1,0 +1,20 @@
+# Paths kept out of the repository, with the reason. Relative to the root.
+# Local material, outside the release:
+#   _local/dataverse_v1.2/      Dataverse v1.2 originals: the enterprise file holds the free-text `comment` column, which names settlements.
+#   _local/dataverse_v2/        planned Dataverse v2 files (same data as Data/raw/survey/) and the draft version note.
+#   _local/provenance/          copies of the same data and script from the authors' archive folder, kept for the audit checksums.
+#   _local/release_clean/       cleaned replacements (now in Data/raw/survey/) and drafts.
+#   _local/manuscript_sources/  manuscript sources, author PDFs, hand-typed manuscript tables, the journal's
+#                               sensitive-data checklist, Fig. 1 and Fig. 3 as journal files, sample-frame example maps.
+#   _local/reference_outputs/   2023 archived outputs of the submitted-manuscript script and the article PDF.
+_local/
+# GitHub and Zenodo v1.0.0 data as first released (household and enterprise `comment` fields, 45 withheld
+# household columns, supervisor full names in the choices files), and drafts.
+_not_for_release/
+# Sample-frame inputs: WorldPop and URCA rasters and GADM boundaries (download step), licensed AtlasAI rasters.
+Data/raw/sample_frame/
+# Sample-frame intermediates: the H3 grid with AtlasAI values per cell, and the Fig. 3 redraw (AtlasAI basemap).
+Data/processed/*.gpkg
+Data/processed/*.png
+# Run logs.
+logs/
